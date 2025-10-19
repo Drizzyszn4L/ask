@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* html{
+  overflow-x: hidden;
+} */
+body {
+  background-image: url(multimedia/background.jpg);
+  /* background: linear-gradient(120deg, #ff758c, #ff7eb3); */
+  overflow-x: hidden;
+}
+/* .container{
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1rem;
+} */
+
+header {
+  display: flex;
+  gap: 200px;
+  padding-left: 200px;
+}
+.text {
+  width: 40%;
+  padding-top: 100px;
+  color: white;
+  font-family: ;
+  font-family: "Great Vibes", cursive;
+  /* font-size: 2.5em; */
+}
+.img {
+  padding-top: 100px;
+}
+.img > img {
+  height: 500px;
+  /* max-width: 100px; */
+  border-radius: 5%;
+  width: 400px;
+}
+.text > p {
+  font-weight: 560;
+  font-size: 20px;
+  padding-top: 20px;
+}
+section {
+  display: flex;
+  gap: 20px;
+  padding-top: 50px;
+}
+section > img {
+  width: 400px;
+  padding-left: 60px;
+  padding-right: 40px;
+  border-radius: 10%;
+}
+.higher {
+  padding-left: 100px;
+  display: flex;
+  gap: 250px;
+}
+.fine {
+  padding-top: 70px;
+  /* padding-right: 0px; */
+}
+.fine > img {
+  width: 400px;
+  height: 500px;
+  border-radius: 5%;
+}
+h3 {
+  color: white;
+  font-family: "Great Vibes", cursive;
+  text-align: center;
+  font-size: 30px;
+}
